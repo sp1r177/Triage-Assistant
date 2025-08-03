@@ -1,0 +1,7 @@
+aiogram==3.4.1
+python-dotenv==1.0.0
+sqlite3
+asyncio
+aiohttp==3.9.1
+pydantic==2.5.2
+python-telegram-bot==20.7 
